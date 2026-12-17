@@ -22,3 +22,16 @@ Remember:
 - Steh auf! — Get up!
 - Bist du wach? — Are you awake?
 - Juju wacht auf. — Juju is waking up.
+
+„Juju, es ist Zeit zum Aufwachen!“
+Juju, it's time to wake up!
+
+A sweet morning routine:
+- „Guten Morgen, mein Schatz!“ — Good morning, sweetheart!
+- „Hast du gut geschlafen?“ — Did you sleep well?
+- „Bist du schon wach?“ — Are you awake already?
+- „Komm, wir stehen jetzt auf!“ — Come on, let's get up now!
+Remember:
+
+Zeit zum Aufwachen — time to wake up.
+Zeit zum Aufstehen — time to get up.
