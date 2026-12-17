@@ -11,3 +11,14 @@ aufwachen — to wake up.
 
 „Juju weckt Papa. Papa wacht auf.“
 Juju wakes Daddy up. Daddy wakes up.
+
+
+„Wach auf, Juju!“ — Wake up, Juju!
+
+„Wach auf, mein Schatz!“ — Wake up, sweetheart!
+
+Remember:
+- Wach auf! — Wake up!
+- Steh auf! — Get up!
+- Bist du wach? — Are you awake?
+- Juju wacht auf. — Juju is waking up.
