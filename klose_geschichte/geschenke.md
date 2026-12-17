@@ -11,13 +11,3 @@ slide 3.
 * Dieses Geschenk ist für dich! sagt juju
 
 „Die Kinder machen die Geschenke auf.“ — The kids open the gifts.
-
-You can also say „Die Kinder packen die Geschenke aus.“ — The kids unwrap the gifts.
-
-With Juju:
-- „Möchtest du dein Geschenk aufmachen?“ — Do you want to open your gift?
-- „Was ist in dem Geschenk?“ — What's inside the gift?
-- „Kannst du dein Geschenk alleine auspacken?“ — Can you unwrap your gift by yourself?
-- „Die Kinder haben alle Geschenke ausgepackt!“ — The kids have unwrapped all the gifts!
-
-das Geschenk → die Geschenke (gift → gifts).
